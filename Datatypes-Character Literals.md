@@ -1,30 +1,23 @@
-# Datatypes – Character Literal in Python
+# Datatypes-Character Literal in Python
 
 ## 🎯 Aim
-
 To write a Python program that prints the characters `'T'` and `'a'` using character literals.
 
 ## 🧠 Algorithm
-
-1. Start the program.
-2. Print the character `'T'`.
-3. Print the character `'a'`.
-4. End the program.
+1. Print the character `'T'`.
+2. Print the character `'a'`.
 
 ## 🧾 Program
-
-```python
-print('T')
-print('a')
 ```
-
-## 📤 Output
-
-```text
-T
-a
+char1='T'
+char2='a'
+print(char1)
+print(char2)
 ```
+## Output
 
-## ✅ Result
+<img width="951" height="250" alt="image" src="https://github.com/user-attachments/assets/208f932e-2eff-43fe-a7c3-0815750f759e" />
 
-Thus, the Python program to print the characters `'T'` and `'a'` using character literals was successfully executed.
+## Result
+
+Therefore to write a Python program that prints the characters 'T' and 'a' using character literals is compiled and the output is verified successfully.
